@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "863666920576",
+    "project_id": "studentology-24663",
+    "storage_bucket": "studentology-24663.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:863666920576:android:29d510a2d7d6b4fb999a65",
+        "android_client_info": {
+          "package_name": "com.example.studentology"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAI62BFHAppcXOo1j31_sDnPv6NuHfk8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
