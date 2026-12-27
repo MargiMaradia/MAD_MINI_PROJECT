@@ -14,7 +14,7 @@ The app supports student administration, user authentication, academic schedulin
 - Add, update, search, and organize library books
 - Review and manage student leave requests
 - Add and manage campus activities
-- Use an centralized admin dashboard
+- Use a centralized admin dashboard
 
 ### Student Features
 
